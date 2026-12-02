@@ -1,0 +1,220 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: black;
+}
+
+.header {
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+    width: 100%;
+    padding: 0 7vw;
+    color: black;
+    background-color: #FFFCF0;
+}
+
+.header ul li:hover {
+    background-color: #BBF0D6;
+    color: white;
+    border-radius: 30px;
+    padding: 5px 20px;
+    text-align: center;
+    align-items: center;
+}
+
+.home {
+    position: relative;
+    background: url('images/outdoor.jpeg') !important;
+    background-size: cover !important;
+    min-height: 90vh;
+}
+
+.home .home-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.container {
+    padding: 80px;
+}
+
+
+.galeri img {
+    border-radius: 150px;
+}
+
+.home-ruangan img {
+    border-radius: 250px 0 0 250px;
+}
+
+.home-menu img {
+    border-radius: 0 250px 250px 0;
+}
+
+
+.ruangan {
+    background-color: #EBFBE2;
+    padding: 0 100px 0 100px;
+}
+
+.ruangan-row {
+    border-radius: 20px;
+    border-color: black !important;
+    background-color: #FFFEDD !important;
+    columns: 10;
+    justify-content: center;
+}
+
+.ruangan-row img {
+    border-radius: 40px;
+}
+
+
+
+.hubungi-kami {
+    padding: 10px 20px !important;
+    /* Padding tombol */
+    border: black;
+    /* Hilangkan border */
+    border-radius: 5px !important;
+    /* Bentuk sudut tombol */
+    color: black !important;
+    background-color: #ABDA92 !important;
+}
+
+.hubungi-kami:hover {
+    background-color: #45a049;
+    color: white;
+}
+
+/* ------ PAGE RESERVASI ----- */
+.reservation_page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: url(../images/resto4.jpeg);
+}
+
+.container-form {
+    max-width: 950px;
+    padding: 28px;
+    margin: 0px 28px;
+    overflow: hidden;
+    border: 1px solid #EBFBE2;
+    background-color: #EBFBE2;
+}
+
+.container-form h3 {
+    font-size: 26px;
+    font-weight: bold;
+    padding-bottom: 8px;
+    text-align: center;
+}
+
+.reservation-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 20px 0px;
+}
+
+.input-box {
+    display: flex;
+    flex-wrap: wrap;
+    width: 50%;
+    padding-bottom: 15px;
+    margin-top: 5px;
+}
+
+.input-box:nth-child(2n) {
+    justify-content: end;
+}
+
+.input-box input {
+    height: 35px;
+    width: 95%;
+    padding: 0 10 px;
+    border-radius: 5px;
+    border: 1px solid;
+    outline: none;
+    font-size: 18px;
+    margin-top: 5px;
+}
+
+.input-box select {
+    min-height: 35px;
+    width: 95%;
+    padding: 25px 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1.5px solid;
+    outline: none;
+    font-size: 20px;
+}
+
+/*  --- GALERI ---  */
+.container-galeri {
+    max-width: 1223px;
+    width: 90%;
+    margin: auto;
+    padding: 40px 0px;
+}
+
+.container-galeri h2 {
+    margin-bottom: 2rem;
+}
+
+.picts-gallery {
+    display: inline-block;
+    gap: 20px;
+}
+
+.column-gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+    border-radius: 5px;
+    object-fit: cover;
+}
+
+/*  --- P A K E T ---  */
+.menu {
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    align-items: center;
+    background-color: #ABDA92;
+    display: inline-block;
+}
+
+.menu h1 {
+    padding-top: 100px;
+    text-align: center;
+}
+
+.menu img {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    max-width: 1220px;
+}
+
+/* CSS untuk tombol pada modal */
+.modal {
+    border-radius: 30px !important;
+}
+
+.modal .modal-body {
+    background-color: #c0efa65f !important;
+}

@@ -1,0 +1,356 @@
+* {
+    /*diaplikasikan keseluruhan*/
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    color: black;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* ------  H E A D E R  ------ */
+.logo img {
+    width: 150px;
+}
+
+.bar {
+    display: none;
+}
+
+.header {
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+    width: 100%;
+    padding: 0 7vw;
+    color: black;
+    background-color: #FFFCF0;
+}
+
+.header ul li:hover {
+    background-color: #BBF0D6;
+    color: white;
+    border-radius: 30px;
+    padding: 5px 20px;
+    text-align: center;
+    align-items: center;
+}
+
+
+/* ------  P A K E T  ------ */
+.paket {
+    display: flex;
+    margin: 0;
+    text-align: center;
+    align-items: center;
+    overflow: hidden;
+    background-color: #FFFCF0;
+}
+
+.pict_paket {
+    width: 50%;
+    text-align: right;
+}
+
+.text_paket {
+    text-align: left;
+    padding: 50px;
+    color: rgb(10, 50, 1);
+}
+
+.text_paket h1 {
+    padding-bottom: 30px;
+}
+
+.main_btn {
+    display: inline-block;
+    color: black;
+    background-color: rgb(255, 237, 73);
+    border: 2px solid rgb(193, 171, 94);
+    border-radius: 30px;
+    padding: 12px 70px;
+    text-align: center;
+    align-items: center;
+    font-size: 14px;
+    margin: 70px 2px;
+    transition-duration: 0.3s;
+    cursor: pointer;
+}
+
+.main_btn:hover {
+    background-color: rgb(193, 171, 94);
+    color: white;
+}
+
+/* ------  G A L E R I  ------ */
+.galeri {
+    background-color: #EBFBE2;
+    display: inline-block;
+    width: 100%;
+}
+
+.pict_galeri {
+    text-align: center;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.pict_galeri img {
+    padding: 10px;
+    width: 150px;
+}
+
+.text_galeri {
+    text-align: center;
+    padding: 30px;
+    color: rgb(10, 50, 1);
+}
+
+.galeri p {
+    text-align: center;
+    padding: 30px;
+    color: rgb(10, 50, 1);
+}
+
+/* ------ PAGE RESERVASI ----- */
+.reservation_page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: url(../images/resto4.jpeg);
+}
+
+.container-form {
+    max-width: 950px;
+    padding: 28px;
+    margin: 0px 28px;
+    overflow: hidden;
+    border: 1px solid #EBFBE2;
+    background-color: #EBFBE2;
+}
+
+.container-form h3 {
+    font-size: 26px;
+    font-weight: bold;
+    padding-bottom: 8px;
+    text-align: center;
+}
+
+.reservation-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 20px 0px;
+}
+
+.input-box {
+    display: flex;
+    flex-wrap: wrap;
+    width: 50%;
+    padding-bottom: 15px;
+    margin-top: 5px;
+}
+
+.input-box:nth-child(2n) {
+    justify-content: end;
+}
+
+.input-box input {
+    height: 35px;
+    width: 95%;
+    padding: 0 10 px;
+    border-radius: 5px;
+    border: 1px solid;
+    outline: none;
+    font-size: 18px;
+    margin-top: 5px;
+}
+
+.input-box select {
+    min-height: 35px;
+    width: 95%;
+    padding: 25px 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1.5px solid;
+    outline: none;
+    font-size: 20px;
+}
+
+.btn-submit button {
+    color: black;
+    background-color: rgb(255, 237, 73);
+    border: 2px solid rgb(193, 171, 94);
+    border-radius: 30px;
+    margin-top: 40px;
+    padding: 10px 165px;
+    text-align: center;
+    font-size: 17px;
+    transition-duration: 0.3s;
+    cursor: pointer;
+}
+
+.btn-submit:hover {
+    background-color: rgb(193, 171, 94);
+    color: white;
+    transform: scale(1.1);
+    /* Optional: Add a scaling effect on hover */
+}
+
+
+/* -------- PAGE RUANGAN --------- */
+.ruangan {
+    display: inline-block;
+    margin-top: 50px;
+    width: 100%;
+    justify-content: center;
+    background-color: #ABDA92;
+}
+
+.ruangan h2 {
+    text-align: center;
+    margin: 50px;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.room-content {
+    display: flex;
+    padding: 10px;
+    margin: 15px 50px;
+    border-radius: 15px;
+    width: 90%;
+    box-shadow: #ABDA92;
+    background-color: #EBFBE2;
+}
+
+.room-content img {
+    border-radius: 15px;
+}
+
+.text-ruangan {
+    display: inline-block;
+    margin: 50px;
+    margin-right: 0px;
+    width: 70%;
+}
+
+.text-ruangan h3 {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.text-ruangan p {
+    text-align: left;
+}
+
+.text-ruangan ul {
+    text-align: left;
+}
+
+.btn-ruangan {
+    display: inline;
+    margin: 20px;
+    text-align: right;
+}
+
+.ruang_btn {
+    display: inline-block;
+    color: black;
+    background-color: transparent;
+    border: 2px solid #ABDA92;
+    border-radius: 30px;
+    padding: 10px 70px;
+    text-align: center;
+    font-size: 14px;
+    margin: 4px 2px;
+    transition-duration: 0.3s;
+    cursor: pointer;
+}
+
+.ruang_btn:hover {
+    background-color: #ABDA92;
+    color: white;
+}
+
+/*  --- GALERI ---  */
+.container-galeri {
+    max-width: 1223px;
+    width: 90%;
+    margin: auto;
+    padding: 40px 0px;
+}
+
+.container-galeri h2 {
+    margin-bottom: 2rem;
+}
+
+.picts-gallery {
+    display: inline-block;
+    gap: 20px;
+}
+
+.column-gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+    border-radius: 5px;
+    object-fit: cover;
+}
+
+/*  --- P A K E T ---  */
+.menu {
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    align-items: center;
+    background-color: #ABDA92;
+    display: inline-block;
+}
+
+.menu h1 {
+    padding-top: 100px;
+    text-align: center;
+}
+
+.menu img {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    max-width: 1220px;
+}
+
+/* CSS untuk tombol pada modal */
+.modal {
+    border-radius: 30px !important;
+}
+
+.modal .modal-body {
+    background-color: #c0efa65f !important;
+}
+
+.modal .btn-primary {
+    background-color: #ABDA92 !important;
+    /* Warna latar belakang tombol */
+    border-color: #4CAF50 !important;
+    /* Warna border tombol */
+    color: black !important;
+    /* Warna teks tombol */
+    border-radius: 25px !important;
+    align-items: center !important;
+    text-align: center !important;
+}
+
+.modal .btn-primary:hover {
+    background-color: #60bb64 !important;
+    /* Warna latar belakang tombol saat di-hover */
+    border-color: #45a049 !important;
+    /* Warna border tombol saat di-hover */
+    color: white !important;
+}

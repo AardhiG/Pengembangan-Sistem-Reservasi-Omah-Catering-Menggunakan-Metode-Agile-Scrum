@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Omah Catering | Galeri</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #FFFDF5;
+      color: #333;
+      overflow-x: hidden;
+    }
+
+    /* ==============================
+        NAVBAR (sesuai paket.php)
+        ============================== */
+    .navbar {
+      background-color: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(6px);
+      transition: all 0.4s ease-in-out;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    }
+
+    .navbar .nav-link {
+      color: #333 !important;
+      font-weight: 500;
+      margin-right: 18px;
+      transition: color 0.3s;
+    }
+
+    .navbar .nav-link:hover {
+      color: #2e7d32 !important;
+    }
+
+    .navbar .navbar-brand {
+      color: #2e7d32 !important;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+
+    .navbar .btn-brand {
+      background-color: #2e7d32;
+      color: #fff;
+      border: none;
+      font-weight: 500;
+      padding: 0.5rem 1.2rem;
+      transition: all 0.3s ease;
+      border-radius: 50px;
+    }
+
+    .navbar .btn-brand:hover {
+      background-color: #1b5e20;
+    }
+
+    /* Efek scroll */
+    .navbar-scrolled {
+      background-color: rgba(255, 255, 255, 0.95) !important;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    /* ==============================
+        SECTION TITLE
+        ============================== */
+    h2 {
+      font-weight: 700;
+      color: #2e7d32;
+      margin-bottom: 40px;
+      text-transform: uppercase;
+      position: relative;
+    }
+
+    h2::after {
+      content: '';
+      width: 80px;
+      height: 3px;
+      background-color: #2e7d32;
+      display: block;
+      margin: 10px auto 0;
+      border-radius: 2px;
+    }
+
+    h3 {
+      color: #2e7d32;
+      font-weight: 600;
+      margin-bottom: 25px;
+    }
+
+    /* ==============================
+        GALLERY
+        ============================== */
+    .gallery-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-bottom: 50px;
+    }
+
+    .gallery-item {
+      flex: 1 1 calc(33.333% - 20px);
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+      background-color: #fff;
+    }
+
+    .gallery-item:hover {
+      transform: scale(1.03);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+    }
+
+    /* ==============================
+        RESERVATION BUTTON (fixed)
+        ============================== */
+    .fixed-reservation-btn {
+      position: fixed;
+      right: 20px;
+      bottom: 25px;
+      z-index: 1000;
+    }
+
+    .fixed-reservation-btn .btn {
+      background-color: #2e7d32;
+      color: white;
+      border: none;
+      padding: 14px 28px;
+      border-radius: 50px;
+      font-weight: 600;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+      transition: all 0.3s ease;
+    }
+
+    .fixed-reservation-btn .btn:hover {
+      background-color: #1b5e20;
+      transform: scale(1.05);
+    }
+
+    /* ==============================
+        FOOTER
+        ============================== */
+    .footer {
+      background-color: #222;
+      color: white;
+    }
+    
+
+    .footer h5 {
+      font-weight: 700;
+      margin-bottom: 15px;
+    }
+
+    .footer p {
+      font-size: 15px;
+      margin: 3px 0;
+    }
+
+    @media (max-width: 992px) {
+      .gallery-item {
+        flex: 1 1 calc(50% - 15px);
+      }
+    }
+
+    @media (max-width: 576px) {
+      .gallery-item {
+        flex: 1 1 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg fixed-top py-3">
+    <div class="container">
+      <a class="navbar-brand fw-bold fs-4" href="../../index.html">Omah Catering</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link" href="../../index.html#hero">Beranda</a></li>
+          <li class="nav-item"><a class="nav-link" href="../../index.html#why-us">Tentang</a></li>
+          <li class="nav-item"><a class="nav-link" href="paket.php">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="galeri.html">Galeri</a></li>
+        </ul>
+        <button type="button" class="btn btn-brand rounded-pill d-none d-lg-block" data-bs-toggle="modal" data-bs-target="#contactModal">
+            Hubungi Kami
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container py-5 mt-5">
+    <div class="text-center mb-5">
+      <h2>Galeri Omah Catering</h2>
+      <p class="text-muted">Beberapa momen dan hidangan terbaik dari Omah Catering Wonosobo</p>
+    </div>
+
+    <div class="section mb-5">
+      
+      <div class="gallery-row">
+        <div class="gallery-item"><img src="images/weddingnih.JPG" alt="Wedding 1"></div>
+        <div class="gallery-item"><img src="images/weddingwow.jpg" alt="Wedding 2"></div>
+        <div class="gallery-item"><img src="images/weddinglagi.jpg" alt="Wedding 3"></div>
+        <div class="gallery-item"><img src="images/weddinghehe.jpg" alt="Wedding 4"></div>
+        <div class="gallery-item"><img src="images/Weddingloh.JPG" alt="Wedding 5"></div>
+        <div class="gallery-item"><img src="images/weddingkeren.JPG" alt="Wedding 6"></div>
+      </div>
+    </div>
+
+    <div class="section mb-5">
+      <h3>Menu dan Hidangan</h3>
+      <div class="gallery-row">
+        <div class="gallery-item"><img src="images/food1.jpg" alt="Food 1"></div>
+        <div class="gallery-item"><img src="images/food5.jpg" alt="Food 2"></div>
+        <div class="gallery-item"><img src="images/snack1.jpg" alt="Food 3"></div>
+        <div class="gallery-item"><img src="images/food2.jpg" alt="Food 4"></div>
+        <div class="gallery-item"><img src="images/food3.jpg" alt="Food 5"></div>
+        <div class="gallery-item"><img src="images/snack3.jpg" alt="Food 6"></div>
+      </div>
+    </div>
+  </div>
+
+  
+  <footer id="footer" class="footer pt-5 pb-4">
+    <div class="container text-center text-md-start">
+      <div class="row gy-4">
+        <div class="col-md-4 col-lg-4 col-xl-4 mx-auto">
+          <h5 class="text-uppercase fw-bold">Omah Catering</h5>
+          <hr class="mb-4 mt-0 d-inline-block" style="width: 60px; background-color: var(--secondary-color); height: 2px"/>
+          <p>Solusi praktis dan lezat untuk segala kebutuhan konsumsi acara Anda di Wonosobo dan sekitarnya. Hubungi kami untuk penawaran terbaik.</p>
+        </div>
+        <div class="col-md-4 col-lg-2 col-xl-2 mx-auto">
+          <h5 class="text-uppercase fw-bold">Navigasi</h5>
+           <hr class="mb-4 mt-0 d-inline-block" style="width: 60px; background-color: var(--secondary-color); height: 2px"/>
+          <p><a href="#hero">Beranda</a></p>
+          <p><a href="#paket">Paket</a></p>
+          <p><a href="#galeri">Galeri</a></p>
+        </div>
+        <div class="col-md-4 col-lg-3 col-xl-3 mx-auto">
+          <h5 class="text-uppercase fw-bold">Kontak</h5>
+           <hr class="mb-4 mt-0 d-inline-block" style="width: 60px; background-color: var(--secondary-color); height: 2px"/>
+          <p><i class="bi bi-geo-alt-fill me-3"></i>Jl. LetJend Supratman, Wonosobo</p>
+          <p><i class="bi bi-envelope-fill me-3"></i>kontak@omahcatering.com</p>
+          <p><i class="bi bi-telephone-fill me-3"></i>+62 812 3456 7890</p>
+        </div>
+      </div>
+       <div class="text-center p-3 mt-4">
+        <div class="social-icons">
+            <a href="#" class="text-white"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="text-white"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="text-white"><i class="bi bi-whatsapp"></i></a>
+        </div>
+        <p class="mt-3">&copy; 2025 Omah Catering. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+  
+  <div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="contactModalLabel">Hubungi Kami</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p>Anda bisa menghubungi kami melalui kontak di bawah ini untuk konsultasi dan pemesanan:</p>
+          <ul class="list-unstyled">
+            <li class="mb-3">
+              <i class="bi bi-whatsapp" style="color: #25D366;"></i>
+              <strong>WhatsApp:</strong> <a href="https://wa.me/6281234567890" target="_blank">0812-3456-7890</a>
+            </li>
+            <li class="mb-3">
+              <i class="bi bi-instagram" style="color: #E4405F;"></i>
+              <strong>Instagram:</strong> <a href="https://www.instagram.com/omahcatering" target="_blank">@omahcatering</a>
+            </li>
+            <li class="mb-2">
+              <i class="bi bi-envelope" style="color: #6c757d;"></i>
+              <strong>Email:</strong> <a href="mailto:kontak@omahcatering.com">kontak@omahcatering.com</a>
+            </li>
+          </ul>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Efek navbar saat discroll
+    window.addEventListener('scroll', () => {
+      const navbar = document.querySelector('.navbar');
+      if (window.scrollY > 50) navbar.classList.add('navbar-scrolled');
+      else navbar.classList.remove('navbar-scrolled');
+    });
+  </script>
+</body>
+</html>
